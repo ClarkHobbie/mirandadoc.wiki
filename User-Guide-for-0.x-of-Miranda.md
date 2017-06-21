@@ -12,3 +12,5 @@ Miranda solves this problem by providing an interface that is fault-tolerant, wh
 * [Creating a Topic](#creating-a-topic)
 * [Creating a Subscription](#creating-a-subscription)
 * [Publishing an Event](#publishing)
+
+# Creating a User
