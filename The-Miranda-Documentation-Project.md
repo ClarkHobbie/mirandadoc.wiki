@@ -1,4 +1,4 @@
-Welcome to the mirandadoc wiki!
+# Documentation
 
 Start with the User Guide and API reference
 
